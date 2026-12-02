@@ -5,7 +5,7 @@ publications.unshift([
   2026,
   "Gerardo M. Casanola-Martin, Amirreza Daghighi, August Amb, Grace Tiffany, Durbek Usmanov, Dmitri Kilin, Svetlana Kilina, Bakhtiyor Rasulev.",
   "Predicting the Optical Response Properties of Single-Walled Carbon Nanotubes Using a Combined Quantum Mechanics and Machine Learning Approach",
-  "Small. Accepted for publication (manuscript ID: 2929558)."
+  "Small (2026). Published online November 28, 2026. DOI: 10.1002/smll.76793."
 ]);
 
 const results = document.getElementById("publication-results");
